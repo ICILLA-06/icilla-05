@@ -1,3 +1,3 @@
 # icilla-05
-creating a personal website for models using hostinger
+creating a personalized website for models using hostinger
 # helping models organize their portfolio 
